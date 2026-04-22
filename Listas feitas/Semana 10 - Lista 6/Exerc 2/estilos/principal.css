@@ -1,0 +1,57 @@
+ *{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+header {
+    background: rgb(0, 0, 0);
+    color: rgb(255, 0, 0);
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+nav {
+    background: #d3fcc9;
+    padding: 10px;
+}
+
+nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: rgb(255, 0, 0);
+}
+
+
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 10px;
+    padding: 10px;
+}
+
+
+section {
+    background: #ddd;
+    padding: 10px;
+}
+
+
+article {
+    margin-top: 10px;
+}
+
+aside {
+    background: #eee;
+    padding: 10px;
+}
+
+footer {
+    background: #ff0000;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+img{
+    height: 30px;
+    width: 30px;
+    border-radius: 10%;
+}
